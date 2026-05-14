@@ -1,6 +1,6 @@
 # Customer Support Handoff Agent — AI Product Portfolio
 
-> **Divya Sekaran** · sdivyasekaran@gmail.com · Built May 2026
+> **Divya Sekaran** · sdivyasekaran@gmail.com ·
 > An end-to-end AI product POC with the eval, model, prompt, and RAG decisions documented as PM memos.
 
 ## The product (60-second version)
