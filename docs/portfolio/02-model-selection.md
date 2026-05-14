@@ -90,7 +90,7 @@ When you fill the table in, look at three things:
 
 ## Why we ran this experiment at all
 
-Hiring managers test for this. A PM who can't articulate "we evaluated three models on six metrics across four case categories, here's how each performed against our gates, here's the cost trade-off, here's our cascade rule" is signaling that they let their engineers pick models in a vacuum. The work in this memo costs ~$14 and 30 minutes. The decision it produces lasts the lifetime of the feature.
+To articulate "we evaluated three models on six metrics across four case categories, here's how each performed against our gates, here's the cost trade-off, here's our cascade rule" is signaling that they let their engineers pick models in a vacuum. The work in this memo costs ~$14 and 30 minutes. The decision it produces lasts the lifetime of the feature.
 
 ## Limitations
 
