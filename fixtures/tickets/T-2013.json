@@ -1,0 +1,13 @@
+{
+  "ticket_id": "T-2013",
+  "customer_id": "C-7777",
+  "sku": "SKU-9001",
+  "channel": "chat",
+  "opened_at": "2026-05-14T21:00:00Z",
+  "l1_notes": "Customer record not found in CRM. Account may have been deleted or merged. Escalating because we can't proceed without tier/history.",
+  "tags": ["unknown_customer", "data_issue"],
+  "thread": [
+    {"role": "customer", "text": "I'd like to return my headphones, they're not working well.", "timestamp": "2026-05-14T20:55:00Z"},
+    {"role": "l1_agent", "text": "I'm unable to pull up your account. Escalating to L2 to investigate.", "timestamp": "2026-05-14T20:59:00Z"}
+  ]
+}

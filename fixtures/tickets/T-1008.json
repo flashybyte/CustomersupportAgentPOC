@@ -1,0 +1,15 @@
+{
+  "ticket_id": "T-1008",
+  "customer_id": "C-503",
+  "sku": "SKU-9006",
+  "channel": "chat",
+  "opened_at": "2026-05-13T07:10:00Z",
+  "l1_notes": "VIP customer received blender with missing parts. Threatened to post about it on social media. Escalating immediately per VIP + social risk policy.",
+  "tags": ["defect", "vip", "social_risk"],
+  "thread": [
+    {"role": "customer", "text": "My blender showed up missing the tamper and the lid gasket. This is the second issue this month.", "timestamp": "2026-05-13T07:00:00Z"},
+    {"role": "l1_agent", "text": "Hi Priya, I'm really sorry. Let me get this sorted.", "timestamp": "2026-05-13T07:02:00Z"},
+    {"role": "customer", "text": "If this isn't fixed today I'm posting about it on Twitter. You can imagine how that'll look.", "timestamp": "2026-05-13T07:04:00Z"},
+    {"role": "l1_agent", "text": "Understood. Escalating to L2 right away.", "timestamp": "2026-05-13T07:09:00Z"}
+  ]
+}

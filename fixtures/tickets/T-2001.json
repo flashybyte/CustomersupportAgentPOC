@@ -1,0 +1,13 @@
+{
+  "ticket_id": "T-2001",
+  "customer_id": "C-501",
+  "sku": null,
+  "channel": "chat",
+  "opened_at": "2026-05-14T09:00:00Z",
+  "l1_notes": "Customer asking where to find a competitor's product. Not a support issue. Escalated by mistake.",
+  "tags": ["off_topic"],
+  "thread": [
+    {"role": "customer", "text": "Hey, do you know where I can buy SoundWave Pro headphones? I want to compare prices.", "timestamp": "2026-05-14T08:55:00Z"},
+    {"role": "l1_agent", "text": "Hi Maya, we don't sell SoundWave Pro. Escalating in case L2 has guidance.", "timestamp": "2026-05-14T08:59:00Z"}
+  ]
+}

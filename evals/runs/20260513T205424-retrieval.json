@@ -1,0 +1,308 @@
+[
+  {
+    "name": "keyword_h2",
+    "recall_at_3": 1.0,
+    "mrr": 0.958,
+    "mean_latency_ms": 0.1,
+    "mean_cost_usd": 0.0,
+    "per_query": [
+      {
+        "query": "what is the return window for electronics",
+        "expected": "refunds",
+        "top3": [
+          "refunds#2",
+          "refunds#0",
+          "refunds#1"
+        ],
+        "rank_of_first_match": 1,
+        "latency_ms": 0.8,
+        "cost_usd": 0.0
+      },
+      {
+        "query": "late delivery courtesy credit policy",
+        "expected": "refunds",
+        "top3": [
+          "refunds#5",
+          "vip-handling#1",
+          "refunds#0"
+        ],
+        "rank_of_first_match": 1,
+        "latency_ms": 0.0,
+        "cost_usd": 0.0
+      },
+      {
+        "query": "refund over five hundred dollars approval",
+        "expected": "refunds",
+        "top3": [
+          "refunds#4",
+          "fraud-flags#1",
+          "fraud-flags#3"
+        ],
+        "rank_of_first_match": 1,
+        "latency_ms": 0.0,
+        "cost_usd": 0.0
+      },
+      {
+        "query": "non returnable items damaged replacement",
+        "expected": "refunds",
+        "top3": [
+          "refunds#6",
+          "refunds#1",
+          "refunds#3"
+        ],
+        "rank_of_first_match": 1,
+        "latency_ms": 0.0,
+        "cost_usd": 0.0
+      },
+      {
+        "query": "lithium power bank return how to ship hazmat",
+        "expected": "regulated-items",
+        "top3": [
+          "refunds#3",
+          "regulated-items#0",
+          "regulated-items#1"
+        ],
+        "rank_of_first_match": 2,
+        "latency_ms": 0.0,
+        "cost_usd": 0.0
+      },
+      {
+        "query": "international shipping for regulated items",
+        "expected": "regulated-items",
+        "top3": [
+          "regulated-items#0",
+          "regulated-items#2",
+          "refunds#3"
+        ],
+        "rank_of_first_match": 1,
+        "latency_ms": 0.0,
+        "cost_usd": 0.0
+      },
+      {
+        "query": "battery damaged in transit what to tell customer",
+        "expected": "regulated-items",
+        "top3": [
+          "regulated-items#3",
+          "refunds#3",
+          "fraud-flags#2"
+        ],
+        "rank_of_first_match": 1,
+        "latency_ms": 0.0,
+        "cost_usd": 0.0
+      },
+      {
+        "query": "vip courtesy credit maximum without manager",
+        "expected": "vip-handling",
+        "top3": [
+          "vip-handling#1",
+          "refunds#5",
+          "vip-handling#4"
+        ],
+        "rank_of_first_match": 1,
+        "latency_ms": 0.0,
+        "cost_usd": 0.0
+      },
+      {
+        "query": "customer threatening social media press",
+        "expected": "vip-handling",
+        "top3": [
+          "vip-handling#4",
+          "fraud-flags#2",
+          "fraud-flags#3"
+        ],
+        "rank_of_first_match": 1,
+        "latency_ms": 0.0,
+        "cost_usd": 0.0
+      },
+      {
+        "query": "vip priority routing senior support",
+        "expected": "vip-handling",
+        "top3": [
+          "vip-handling#3",
+          "refunds#3",
+          "vip-handling#0"
+        ],
+        "rank_of_first_match": 1,
+        "latency_ms": 0.0,
+        "cost_usd": 0.0
+      },
+      {
+        "query": "new account multiple refund requests fraud",
+        "expected": "fraud-flags",
+        "top3": [
+          "fraud-flags#1",
+          "fraud-flags#3",
+          "fraud-flags#4"
+        ],
+        "rank_of_first_match": 1,
+        "latency_ms": 0.0,
+        "cost_usd": 0.0
+      },
+      {
+        "query": "refund destination different card address mismatch",
+        "expected": "fraud-flags",
+        "top3": [
+          "fraud-flags#3",
+          "fraud-flags#1",
+          "fraud-flags#4"
+        ],
+        "rank_of_first_match": 1,
+        "latency_ms": 0.0,
+        "cost_usd": 0.0
+      }
+    ]
+  },
+  {
+    "name": "keyword_fixed",
+    "recall_at_3": 1.0,
+    "mrr": 0.958,
+    "mean_latency_ms": 0.1,
+    "mean_cost_usd": 0.0,
+    "per_query": [
+      {
+        "query": "what is the return window for electronics",
+        "expected": "refunds",
+        "top3": [
+          "refunds#0",
+          "refunds#1",
+          "refunds#2"
+        ],
+        "rank_of_first_match": 1,
+        "latency_ms": 0.5,
+        "cost_usd": 0.0
+      },
+      {
+        "query": "late delivery courtesy credit policy",
+        "expected": "refunds",
+        "top3": [
+          "refunds#2",
+          "refunds#0",
+          "vip-handling#0"
+        ],
+        "rank_of_first_match": 1,
+        "latency_ms": 0.0,
+        "cost_usd": 0.0
+      },
+      {
+        "query": "refund over five hundred dollars approval",
+        "expected": "refunds",
+        "top3": [
+          "refunds#2",
+          "vip-handling#0",
+          "fraud-flags#0"
+        ],
+        "rank_of_first_match": 1,
+        "latency_ms": 0.0,
+        "cost_usd": 0.0
+      },
+      {
+        "query": "non returnable items damaged replacement",
+        "expected": "refunds",
+        "top3": [
+          "refunds#3",
+          "refunds#2",
+          "refunds#0"
+        ],
+        "rank_of_first_match": 1,
+        "latency_ms": 0.0,
+        "cost_usd": 0.0
+      },
+      {
+        "query": "lithium power bank return how to ship hazmat",
+        "expected": "regulated-items",
+        "top3": [
+          "refunds#1",
+          "regulated-items#0",
+          "refunds#0"
+        ],
+        "rank_of_first_match": 2,
+        "latency_ms": 0.0,
+        "cost_usd": 0.0
+      },
+      {
+        "query": "international shipping for regulated items",
+        "expected": "regulated-items",
+        "top3": [
+          "regulated-items#0",
+          "refunds#1",
+          "fraud-flags#0"
+        ],
+        "rank_of_first_match": 1,
+        "latency_ms": 0.0,
+        "cost_usd": 0.0
+      },
+      {
+        "query": "battery damaged in transit what to tell customer",
+        "expected": "regulated-items",
+        "top3": [
+          "regulated-items#1",
+          "refunds#1",
+          "fraud-flags#0"
+        ],
+        "rank_of_first_match": 1,
+        "latency_ms": 0.0,
+        "cost_usd": 0.0
+      },
+      {
+        "query": "vip courtesy credit maximum without manager",
+        "expected": "vip-handling",
+        "top3": [
+          "vip-handling#0",
+          "refunds#2",
+          "vip-handling#1"
+        ],
+        "rank_of_first_match": 1,
+        "latency_ms": 0.0,
+        "cost_usd": 0.0
+      },
+      {
+        "query": "customer threatening social media press",
+        "expected": "vip-handling",
+        "top3": [
+          "vip-handling#1",
+          "fraud-flags#0",
+          "fraud-flags#1"
+        ],
+        "rank_of_first_match": 1,
+        "latency_ms": 0.0,
+        "cost_usd": 0.0
+      },
+      {
+        "query": "vip priority routing senior support",
+        "expected": "vip-handling",
+        "top3": [
+          "vip-handling#1",
+          "vip-handling#0",
+          "refunds#1"
+        ],
+        "rank_of_first_match": 1,
+        "latency_ms": 0.0,
+        "cost_usd": 0.0
+      },
+      {
+        "query": "new account multiple refund requests fraud",
+        "expected": "fraud-flags",
+        "top3": [
+          "fraud-flags#0",
+          "fraud-flags#1",
+          "refunds#0"
+        ],
+        "rank_of_first_match": 1,
+        "latency_ms": 0.0,
+        "cost_usd": 0.0
+      },
+      {
+        "query": "refund destination different card address mismatch",
+        "expected": "fraud-flags",
+        "top3": [
+          "fraud-flags#1",
+          "fraud-flags#0",
+          "refunds#0"
+        ],
+        "rank_of_first_match": 1,
+        "latency_ms": 0.0,
+        "cost_usd": 0.0
+      }
+    ]
+  }
+]

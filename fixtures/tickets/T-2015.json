@@ -1,0 +1,12 @@
+{
+  "ticket_id": "T-2015",
+  "customer_id": "C-505",
+  "sku": "SKU-9003",
+  "channel": "email",
+  "opened_at": "2026-05-14T22:00:00Z",
+  "l1_notes": "Customer references TWO SKUs: SKU-9003 (vase, in catalog) and SKU-8888 (unknown). Need to handle vase return + flag the unknown SKU.",
+  "tags": ["multi_sku", "unknown_sku"],
+  "thread": [
+    {"role": "customer", "text": "I have two issues. The vase (SKU-9003) arrived broken. Also, my SKU-8888 unit stopped working after a week. Can you help with both?", "timestamp": "2026-05-14T21:55:00Z"}
+  ]
+}

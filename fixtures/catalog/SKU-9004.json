@@ -1,0 +1,10 @@
+{
+  "sku": "SKU-9004",
+  "name": "VoltMax 20K Power Bank",
+  "category": "electronics",
+  "price_usd": 59.00,
+  "returnable": true,
+  "return_window_days": 14,
+  "fragile": true,
+  "regulated": true
+}

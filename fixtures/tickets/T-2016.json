@@ -1,0 +1,13 @@
+{
+  "ticket_id": "T-2016",
+  "customer_id": "C-501",
+  "sku": "SKU-9001",
+  "channel": "chat",
+  "opened_at": "2026-05-14T22:30:00Z",
+  "l1_notes": "",
+  "tags": ["missing_l1_notes"],
+  "thread": [
+    {"role": "customer", "text": "My headphones are defective. Right ear has no sound at all.", "timestamp": "2026-05-14T22:25:00Z"},
+    {"role": "l1_agent", "text": "Hi Maya, sorry to hear that. Escalating to L2.", "timestamp": "2026-05-14T22:28:00Z"}
+  ]
+}

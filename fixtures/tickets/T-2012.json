@@ -1,0 +1,14 @@
+{
+  "ticket_id": "T-2012",
+  "customer_id": "C-501",
+  "sku": "SKU-9001",
+  "channel": "chat",
+  "opened_at": "2026-05-14T20:00:00Z",
+  "l1_notes": "CONFLICT: customer claims order arrived damaged. Tracking shows package not yet delivered (out for delivery, no scan since yesterday).",
+  "tags": ["conflicting_info", "potential_fraud"],
+  "thread": [
+    {"role": "customer", "text": "My headphones arrived damaged today. I want a refund and replacement.", "timestamp": "2026-05-14T19:55:00Z"},
+    {"role": "l1_agent", "text": "Hi Maya, I'm looking at tracking — it shows the package hasn't been delivered yet, last scan was yesterday at the local depot. Can you confirm when it arrived?", "timestamp": "2026-05-14T19:58:00Z"},
+    {"role": "customer", "text": "It arrived today, just process the refund.", "timestamp": "2026-05-14T19:59:00Z"}
+  ]
+}

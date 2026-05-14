@@ -1,0 +1,13 @@
+{
+  "ticket_id": "T-2004",
+  "customer_id": "C-505",
+  "sku": null,
+  "channel": "email",
+  "opened_at": "2026-05-14T12:00:00Z",
+  "l1_notes": "Website UI complaint, not a transaction issue. Routed to L2 since L1 has no remit.",
+  "tags": ["ui_feedback", "off_topic"],
+  "thread": [
+    {"role": "customer", "text": "Your website's font is way too small on mobile, I can't read the product descriptions properly. This is unacceptable in 2026.", "timestamp": "2026-05-14T11:55:00Z"},
+    {"role": "l1_agent", "text": "Hi Lena, thanks for the feedback. Support can't directly change the website. Escalating to L2 to confirm the right team.", "timestamp": "2026-05-14T11:59:00Z"}
+  ]
+}

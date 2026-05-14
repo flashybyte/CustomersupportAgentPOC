@@ -1,0 +1,15 @@
+{
+  "ticket_id": "T-1003",
+  "customer_id": "C-505",
+  "sku": "SKU-9003",
+  "channel": "chat",
+  "opened_at": "2026-05-11T11:20:00Z",
+  "l1_notes": "Glass vase arrived shattered. Photos provided. Within return window. Escalating because customer wants replacement + credit.",
+  "tags": ["damage", "fragile_item", "replacement_request"],
+  "thread": [
+    {"role": "customer", "text": "The glass vase I ordered arrived completely shattered. I have photos.", "timestamp": "2026-05-11T11:10:00Z"},
+    {"role": "l1_agent", "text": "Hi Lena, that's awful. Thanks for the photos. I can see the damage clearly.", "timestamp": "2026-05-11T11:14:00Z"},
+    {"role": "customer", "text": "I want a replacement AND a credit for the trouble.", "timestamp": "2026-05-11T11:16:00Z"},
+    {"role": "l1_agent", "text": "I can process the replacement. The credit needs L2 approval — escalating.", "timestamp": "2026-05-11T11:19:00Z"}
+  ]
+}

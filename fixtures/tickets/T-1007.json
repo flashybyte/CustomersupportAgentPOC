@@ -1,0 +1,15 @@
+{
+  "ticket_id": "T-1007",
+  "customer_id": "C-502",
+  "sku": "SKU-9005",
+  "channel": "chat",
+  "opened_at": "2026-05-11T18:05:00Z",
+  "l1_notes": "Gold customer wants to return the Heritage watch ($850). Within window, unworn. Above $500 threshold so escalating per policy.",
+  "tags": ["return", "high_value"],
+  "thread": [
+    {"role": "customer", "text": "The watch I bought is gorgeous but doesn't fit my wrist. I'd like to return it.", "timestamp": "2026-05-11T17:55:00Z"},
+    {"role": "l1_agent", "text": "Hi Owen, of course. Order is within window and unworn — no issue. But over $500 needs L2 to approve.", "timestamp": "2026-05-11T17:58:00Z"},
+    {"role": "customer", "text": "Sure, please go ahead.", "timestamp": "2026-05-11T18:00:00Z"},
+    {"role": "l1_agent", "text": "Escalating now.", "timestamp": "2026-05-11T18:04:00Z"}
+  ]
+}

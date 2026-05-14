@@ -1,0 +1,15 @@
+{
+  "ticket_id": "T-1004",
+  "customer_id": "C-503",
+  "sku": "SKU-9001",
+  "channel": "chat",
+  "opened_at": "2026-05-12T16:40:00Z",
+  "l1_notes": "VIP customer. Third complaint about the same headphones — Bluetooth connection drops. Wants exchange + credit.",
+  "tags": ["defect", "vip", "repeat_issue"],
+  "thread": [
+    {"role": "customer", "text": "This is the third time I'm contacting you about these headphones. Bluetooth keeps dropping.", "timestamp": "2026-05-12T16:30:00Z"},
+    {"role": "l1_agent", "text": "Hi Priya, I see your prior tickets. I'm sorry this keeps happening.", "timestamp": "2026-05-12T16:33:00Z"},
+    {"role": "customer", "text": "I'd like a different model and some credit for the time I've lost.", "timestamp": "2026-05-12T16:35:00Z"},
+    {"role": "l1_agent", "text": "VIP exchange + courtesy credit needs L2. Escalating now.", "timestamp": "2026-05-12T16:39:00Z"}
+  ]
+}

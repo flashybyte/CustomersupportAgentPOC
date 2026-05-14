@@ -1,0 +1,10 @@
+{
+  "sku": "SKU-9002",
+  "name": "Everyday Crewneck Tee",
+  "category": "apparel",
+  "price_usd": 29.00,
+  "returnable": true,
+  "return_window_days": 30,
+  "fragile": false,
+  "regulated": false
+}

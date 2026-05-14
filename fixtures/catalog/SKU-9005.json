@@ -1,0 +1,10 @@
+{
+  "sku": "SKU-9005",
+  "name": "Heritage Automatic Watch",
+  "category": "accessories",
+  "price_usd": 850.00,
+  "returnable": true,
+  "return_window_days": 30,
+  "fragile": false,
+  "regulated": false
+}

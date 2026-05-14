@@ -1,0 +1,9 @@
+{
+  "customer_id": "C-504",
+  "first_name": "Alex",
+  "tier": "standard",
+  "lifetime_value_usd": 89.00,
+  "prior_case_count": 0,
+  "account_age_days": 11,
+  "country": "US"
+}

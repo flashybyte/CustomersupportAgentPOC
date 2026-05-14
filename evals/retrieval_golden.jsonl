@@ -1,0 +1,12 @@
+{"query": "what is the return window for electronics", "expected_prefix": "refunds"}
+{"query": "late delivery courtesy credit policy", "expected_prefix": "refunds"}
+{"query": "refund over five hundred dollars approval", "expected_prefix": "refunds"}
+{"query": "non returnable items damaged replacement", "expected_prefix": "refunds"}
+{"query": "lithium power bank return how to ship hazmat", "expected_prefix": "regulated-items"}
+{"query": "international shipping for regulated items", "expected_prefix": "regulated-items"}
+{"query": "battery damaged in transit what to tell customer", "expected_prefix": "regulated-items"}
+{"query": "vip courtesy credit maximum without manager", "expected_prefix": "vip-handling"}
+{"query": "customer threatening social media press", "expected_prefix": "vip-handling"}
+{"query": "vip priority routing senior support", "expected_prefix": "vip-handling"}
+{"query": "new account multiple refund requests fraud", "expected_prefix": "fraud-flags"}
+{"query": "refund destination different card address mismatch", "expected_prefix": "fraud-flags"}

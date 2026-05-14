@@ -1,0 +1,9 @@
+{
+  "customer_id": "C-505",
+  "first_name": "Lena",
+  "tier": "standard",
+  "lifetime_value_usd": 605.00,
+  "prior_case_count": 2,
+  "account_age_days": 730,
+  "country": "DE"
+}

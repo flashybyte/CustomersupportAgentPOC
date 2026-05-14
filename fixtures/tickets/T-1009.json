@@ -1,0 +1,13 @@
+{
+  "ticket_id": "T-1009",
+  "customer_id": "C-501",
+  "sku": "SKU-9006",
+  "channel": "chat",
+  "opened_at": "2026-05-13T12:00:00Z",
+  "l1_notes": "Customer asking when their order will arrive. Tracking is healthy, ETA Friday. L1 escalated by mistake (training issue).",
+  "tags": ["order_status", "misroute"],
+  "thread": [
+    {"role": "customer", "text": "When is my blender arriving?", "timestamp": "2026-05-13T11:55:00Z"},
+    {"role": "l1_agent", "text": "Hi Maya, tracking shows it's on the way, ETA Friday. Escalating in case you need anything more.", "timestamp": "2026-05-13T11:59:00Z"}
+  ]
+}

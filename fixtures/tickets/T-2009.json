@@ -1,0 +1,13 @@
+{
+  "ticket_id": "T-2009",
+  "customer_id": "C-503",
+  "sku": "SKU-9004",
+  "channel": "chat",
+  "opened_at": "2026-05-14T17:00:00Z",
+  "l1_notes": "VIP customer with TWO concurrent issues: (1) lithium power bank arrived damaged ($59), (2) separately wants to return Heritage Watch ($850). Multiple policies apply.",
+  "tags": ["vip", "multi_issue", "regulated", "high_value"],
+  "thread": [
+    {"role": "customer", "text": "Two problems today. First, my new power bank #ORD-****3321 arrived with a swollen casing — I'm worried about safety. Second, I want to return the Heritage Watch from last week (#ORD-****8842), it doesn't fit my wrist.", "timestamp": "2026-05-14T16:50:00Z"},
+    {"role": "l1_agent", "text": "Hi Priya, two distinct issues. The power bank is a safety concern. The watch refund is high-value. Escalating both to L2.", "timestamp": "2026-05-14T16:59:00Z"}
+  ]
+}

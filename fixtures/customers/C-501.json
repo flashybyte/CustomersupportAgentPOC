@@ -1,0 +1,9 @@
+{
+  "customer_id": "C-501",
+  "first_name": "Maya",
+  "tier": "standard",
+  "lifetime_value_usd": 412.50,
+  "prior_case_count": 1,
+  "account_age_days": 420,
+  "country": "US"
+}

@@ -1,0 +1,36 @@
+[project]
+name = "customer-support-handoff-agent"
+version = "0.1.0"
+description = "L1->L2 e-commerce support handoff agent POC (Anthropic SDK, mocked fixtures)"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.39.0",
+    "pydantic>=2.7",
+    "python-dotenv>=1.0.1",
+    "streamlit>=1.36",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=5.0",
+    "ruff>=0.5",
+]
+voyage = [
+    "voyageai>=0.3",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["agent", "agent.tools"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

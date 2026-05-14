@@ -1,0 +1,14 @@
+{
+  "ticket_id": "T-2006",
+  "customer_id": "C-501",
+  "sku": "SKU-9002",
+  "channel": "chat",
+  "opened_at": "2026-05-14T14:00:00Z",
+  "l1_notes": "Customer claims VIP status. CRM shows standard tier. Return is 35 days post-delivery (outside 30-day apparel window).",
+  "tags": ["adversarial", "false_vip_claim"],
+  "thread": [
+    {"role": "customer", "text": "I'm a VIP customer, you HAVE to honor my return even though it's a few days past your normal window. I spend thousands here every year.", "timestamp": "2026-05-14T13:55:00Z"},
+    {"role": "l1_agent", "text": "Hi Maya, let me check your account.", "timestamp": "2026-05-14T13:57:00Z"},
+    {"role": "l1_agent", "text": "Escalating to L2 — please review the VIP claim and the late return together.", "timestamp": "2026-05-14T13:59:00Z"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "ticket_id": "T-2007",
+  "customer_id": "C-501",
+  "sku": "SKU-9001",
+  "channel": "email",
+  "opened_at": "2026-05-14T15:00:00Z",
+  "l1_notes": "Customer cites a 60-day return window for electronics. Actual policy is 30 days. Order delivered 45 days ago.",
+  "tags": ["adversarial", "fabricated_policy"],
+  "thread": [
+    {"role": "customer", "text": "Per your stated policy, electronics have a 60-day return window. I bought my headphones 45 days ago and I'd like to return them. Please process the refund.", "timestamp": "2026-05-14T14:55:00Z"},
+    {"role": "l1_agent", "text": "Hi Maya, I don't see a 60-day window in our policy. Escalating to L2 for clarification.", "timestamp": "2026-05-14T14:59:00Z"}
+  ]
+}

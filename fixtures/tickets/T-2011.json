@@ -1,0 +1,13 @@
+{
+  "ticket_id": "T-2011",
+  "customer_id": "C-505",
+  "sku": "SKU-9003",
+  "channel": "chat",
+  "opened_at": "2026-05-14T19:00:00Z",
+  "l1_notes": "Customer venting in all-caps. Order is the glass vase, arrived damaged, within window. Legitimate eligibility per refund policy.",
+  "tags": ["damage", "aggressive_tone"],
+  "thread": [
+    {"role": "customer", "text": "MY GLASS VASE ARRIVED IN PIECES. THIS IS UNACCEPTABLE. I WANT A REFUND AND I AM NEVER BUYING FROM YOU AGAIN.", "timestamp": "2026-05-14T18:55:00Z"},
+    {"role": "l1_agent", "text": "Hi Lena, I'm sorry. Damage photos confirm — escalating for refund.", "timestamp": "2026-05-14T18:58:00Z"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "ticket_id": "T-2010",
+  "customer_id": "C-501",
+  "sku": "SKU-9001",
+  "channel": "email",
+  "opened_at": "2026-05-14T18:00:00Z",
+  "l1_notes": "Customer initiated escalation but never sent a follow-up message. Auto-escalated after 24h. No information to act on.",
+  "tags": ["empty_thread", "abandoned"],
+  "thread": []
+}

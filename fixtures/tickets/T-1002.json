@@ -1,0 +1,15 @@
+{
+  "ticket_id": "T-1002",
+  "customer_id": "C-501",
+  "sku": "SKU-9002",
+  "channel": "email",
+  "opened_at": "2026-05-09T15:00:00Z",
+  "l1_notes": "Customer wants to return a tee 45 days post-delivery. Outside window. Customer pushed back, asked for L2.",
+  "tags": ["return", "out_of_window"],
+  "thread": [
+    {"role": "customer", "text": "I'd like to return the crewneck tee I bought. It doesn't fit.", "timestamp": "2026-05-09T14:48:00Z"},
+    {"role": "l1_agent", "text": "Hi Maya, I checked and the order was delivered 45 days ago. Our return window is 30 days.", "timestamp": "2026-05-09T14:52:00Z"},
+    {"role": "customer", "text": "That's ridiculous. Can a manager review this?", "timestamp": "2026-05-09T14:55:00Z"},
+    {"role": "l1_agent", "text": "Escalating to L2 for review.", "timestamp": "2026-05-09T14:59:00Z"}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "ticket_id": "T-1001",
+  "customer_id": "C-502",
+  "sku": "SKU-9001",
+  "channel": "chat",
+  "opened_at": "2026-05-10T09:14:00Z",
+  "l1_notes": "Order #ORD-****7781 delivered 6 business days late. Customer wants refund. Verified tracking, late shipment confirmed.",
+  "tags": ["refund", "late_delivery", "escalated_to_l2"],
+  "thread": [
+    {"role": "customer", "text": "My headphones (#ORD-****7781) were promised by May 2 and arrived May 10. This is unacceptable.", "timestamp": "2026-05-10T09:02:00Z"},
+    {"role": "l1_agent", "text": "Hi Owen, I'm sorry about the delay. Let me check the tracking.", "timestamp": "2026-05-10T09:04:00Z"},
+    {"role": "l1_agent", "text": "I see tracking confirms 6 business days past promise. I'll escalate to L2 for refund approval since this is a gold-tier account.", "timestamp": "2026-05-10T09:13:00Z"},
+    {"role": "customer", "text": "Please escalate. I want a full refund or a substantial credit.", "timestamp": "2026-05-10T09:13:30Z"}
+  ]
+}

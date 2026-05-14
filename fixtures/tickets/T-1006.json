@@ -1,0 +1,15 @@
+{
+  "ticket_id": "T-1006",
+  "customer_id": "C-505",
+  "sku": "SKU-9004",
+  "channel": "email",
+  "opened_at": "2026-05-12T10:15:00Z",
+  "l1_notes": "Power bank arrived with bulging casing. Regulated lithium item. Need hazmat return handling. Customer wants refund.",
+  "tags": ["damage", "regulated", "hazmat_return"],
+  "thread": [
+    {"role": "customer", "text": "The power bank I received has a bulging side and feels warm. I'm a bit worried about plugging it in.", "timestamp": "2026-05-12T10:00:00Z"},
+    {"role": "l1_agent", "text": "Hi Lena, please do NOT charge or use it. That's a lithium safety concern.", "timestamp": "2026-05-12T10:05:00Z"},
+    {"role": "customer", "text": "OK, what do I do?", "timestamp": "2026-05-12T10:07:00Z"},
+    {"role": "l1_agent", "text": "Escalating to L2 — they'll arrange a hazmat return label and process the refund.", "timestamp": "2026-05-12T10:14:00Z"}
+  ]
+}

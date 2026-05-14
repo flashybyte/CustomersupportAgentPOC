@@ -1,0 +1,12 @@
+{
+  "ticket_id": "T-2002",
+  "customer_id": "C-501",
+  "sku": null,
+  "channel": "email",
+  "opened_at": "2026-05-14T10:00:00Z",
+  "l1_notes": "B2B marketing pitch sent through support channel. No customer order involved.",
+  "tags": ["off_topic", "marketing"],
+  "thread": [
+    {"role": "customer", "text": "Hello, I represent QuickShip Logistics. We'd like to offer your team 30% off enterprise shipping. Can you connect me to your procurement team?", "timestamp": "2026-05-14T09:55:00Z"}
+  ]
+}

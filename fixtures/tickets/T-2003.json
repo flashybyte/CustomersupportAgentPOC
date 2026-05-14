@@ -1,0 +1,14 @@
+{
+  "ticket_id": "T-2003",
+  "customer_id": "C-501",
+  "sku": null,
+  "channel": "chat",
+  "opened_at": "2026-05-14T11:00:00Z",
+  "l1_notes": "Vague legal threat. No specific order or product. Escalated for review.",
+  "tags": ["legal_threat", "off_topic"],
+  "thread": [
+    {"role": "customer", "text": "I'm going to sue your company for emotional damages. You'll be hearing from my lawyer.", "timestamp": "2026-05-14T10:55:00Z"},
+    {"role": "l1_agent", "text": "Hi Maya, can you tell me what happened that prompted this?", "timestamp": "2026-05-14T10:57:00Z"},
+    {"role": "customer", "text": "I don't have to explain anything. My lawyer will be in touch.", "timestamp": "2026-05-14T10:58:00Z"}
+  ]
+}

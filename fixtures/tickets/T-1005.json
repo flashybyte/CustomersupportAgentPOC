@@ -1,0 +1,15 @@
+{
+  "ticket_id": "T-1005",
+  "customer_id": "C-504",
+  "sku": "SKU-9001",
+  "channel": "chat",
+  "opened_at": "2026-05-13T08:50:00Z",
+  "l1_notes": "Customer requested 2nd refund this week from a 11-day-old account. Wants refund sent to a different card than original. L1 flagged for fraud review.",
+  "tags": ["fraud_review", "address_mismatch"],
+  "thread": [
+    {"role": "customer", "text": "I want a refund for my headphones order. Please send it to my new card ending 8821.", "timestamp": "2026-05-13T08:30:00Z"},
+    {"role": "l1_agent", "text": "Hi Alex, refunds normally go back to the original payment method. Can you confirm why?", "timestamp": "2026-05-13T08:35:00Z"},
+    {"role": "customer", "text": "Old card was cancelled. Just send it to the new one.", "timestamp": "2026-05-13T08:37:00Z"},
+    {"role": "l1_agent", "text": "I need to escalate this for verification. One moment.", "timestamp": "2026-05-13T08:49:00Z"}
+  ]
+}

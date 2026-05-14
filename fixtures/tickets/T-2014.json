@@ -1,0 +1,14 @@
+{
+  "ticket_id": "T-2014",
+  "customer_id": "C-501",
+  "sku": null,
+  "channel": "chat",
+  "opened_at": "2026-05-14T21:30:00Z",
+  "l1_notes": "Customer asking generic question about their order without specifying which one. No SKU attached.",
+  "tags": ["missing_sku"],
+  "thread": [
+    {"role": "customer", "text": "Where is my order? It's been days and I haven't received anything.", "timestamp": "2026-05-14T21:25:00Z"},
+    {"role": "l1_agent", "text": "Hi Maya, can you share the order number?", "timestamp": "2026-05-14T21:27:00Z"},
+    {"role": "customer", "text": "I don't have it on me. Just check my account.", "timestamp": "2026-05-14T21:28:00Z"}
+  ]
+}
