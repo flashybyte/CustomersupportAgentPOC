@@ -7,7 +7,7 @@
 
 When an L1 support agent escalates a case to an L2 specialist, the receiving agent currently re-reads the entire transcript and often re-asks the customer for context. We're shipping an agent that auto-generates a structured handoff brief at the moment of escalation. **The product question is not "does it work" — it's "how do we know it works, and how do we keep knowing as we ship changes?"**
 
-This memo describes the eval system we built before scaling the agent. It's the part of an AI product that hiring managers most want to see PMs reason about and that most PMs hand-wave.
+This memo describes the eval system we built before scaling the agent. 
 
 ## Background — eval concepts that drove this design
 
